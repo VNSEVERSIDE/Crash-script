@@ -133,7 +133,6 @@ task.spawn(function()
 	end
 
 	while true do
-		print("Crash")
-		task.wait()
+	 print("Crash")
 	end
 end)
